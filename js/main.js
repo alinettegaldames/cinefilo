@@ -3,8 +3,10 @@ let peliculas = [];
 let currentIndex = 0;
 let selectedMovie = null;
 
-// URL del backend
-const API_URL = 'http://localhost:5000/api';
+// URL del backend - Dinámico según el entorno
+const API_URL = window.location.hostname === 'localhost' 
+    ? 'http://localhost:5000/api' 
+    : `${window.location.origin}/api`;
 
 // --- LocalStorage fallback para marcas "popular" cuando el backend no responde ---
 function _getPopularOverrides() {
