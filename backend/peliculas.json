@@ -1,0 +1,207 @@
+[
+  {
+    "id": 1764159515647,
+    "nombre": "Happy Gilmore 2",
+    "categorias": [
+      "comedia"
+    ],
+    "tipo": "nueva",
+    "duracion": 155,
+    "satisfaccion": "medio",
+    "resena": "La verdad me gusto que terminara asi la pelicula de happy gilmore y lo increible que aparezca Bad Bunny en la pelicula jsjs",
+    "imagen": "/imagenes/1764159515639-phs38ay9z-OIP.webp",
+    "fecha": "2025-11-26T12:18:35.647Z"
+  },
+  {
+    "id": 1764159456250,
+    "nombre": "Son como niños 2",
+    "categorias": [
+      "comedia"
+    ],
+    "tipo": "repetida",
+    "duracion": 165,
+    "satisfaccion": "medio",
+    "resena": "Una pelicula chistosa para psara la tarde la recomiendo",
+    "imagen": "/imagenes/1764159456245-nd70dgghe-R (1).jpeg",
+    "fecha": "2025-11-26T12:17:36.250Z",
+    "popular": true
+  },
+  {
+    "id": 1764159416048,
+    "nombre": "La vida es Bella",
+    "categorias": [
+      "drama",
+      "otros"
+    ],
+    "tipo": "repetida",
+    "duracion": 170,
+    "satisfaccion": "alto",
+    "resena": "Una muy bella pelicula, la verdad me dio un poco de pena al terminar de verla",
+    "imagen": "/imagenes/1764159416041-hrxq1oiar-aZ7MFlKPfB02Lr9NwZQ4vsYRgcy.jpg",
+    "fecha": "2025-11-26T12:16:56.048Z"
+  },
+  {
+    "id": 1764159278541,
+    "nombre": "Bridgerton",
+    "categorias": [
+      "drama",
+      "otros"
+    ],
+    "tipo": "repetida",
+    "duracion": 210,
+    "satisfaccion": "alto",
+    "resena": "Es una muy buena serie, la verdad no me esperaba que me gustaria tiene muy buena historia",
+    "imagen": "/imagenes/1764159278537-fag0gby3o-OIP (4).webp",
+    "fecha": "2025-11-26T12:14:38.541Z",
+    "popular": true
+  },
+  {
+    "id": 1764159234397,
+    "nombre": "Stranger Things",
+    "categorias": [
+      "accion",
+      "drama",
+      "thriller",
+      "otros"
+    ],
+    "tipo": "nueva",
+    "duracion": 210,
+    "satisfaccion": "alto",
+    "resena": "Una muy buena serie, y ahora viene la siguiente temporadaaaaaaa!!!!",
+    "imagen": "/imagenes/1764159234321-n0pqvtai2-R (3).jpeg",
+    "fecha": "2025-11-26T12:13:54.397Z"
+  },
+  {
+    "id": 1764159162280,
+    "nombre": "El juego del Calamar 2",
+    "categorias": [
+      "accion",
+      "drama",
+      "otros"
+    ],
+    "tipo": "nueva",
+    "duracion": 240,
+    "satisfaccion": "alto",
+    "resena": "Es una muy buena serie, de verdad quede muy enganchado de esta serie ojala que las siguientes sean aun mejores.",
+    "imagen": "/imagenes/1764159162272-js19fen8z-OIP (5).webp",
+    "fecha": "2025-11-26T12:12:42.280Z"
+  },
+  {
+    "id": 1764159102502,
+    "nombre": "The last Of US",
+    "categorias": [
+      "accion",
+      "drama",
+      "terror",
+      "thriller"
+    ],
+    "tipo": "repetida",
+    "duracion": 210,
+    "satisfaccion": "medio",
+    "resena": "Me gusto Por que estaba Pedro Pascal pero en si la serie no es tan buena como el Juego",
+    "imagen": "/imagenes/1764159102498-jy459gdeu-OSK.jpeg",
+    "fecha": "2025-11-26T12:11:42.502Z"
+  },
+  {
+    "id": 1764159036756,
+    "nombre": "One Piece",
+    "categorias": [
+      "accion",
+      "comedia",
+      "otros"
+    ],
+    "tipo": "repetida",
+    "duracion": 2000,
+    "satisfaccion": "bajo",
+    "resena": "Es una serie agradable pero dura muuuuucho ;(",
+    "imagen": "/imagenes/1764159036752-4idts552v-OSK (1).jpeg",
+    "fecha": "2025-11-26T12:10:36.756Z"
+  },
+  {
+    "id": 1764158986228,
+    "nombre": "Shrek 2",
+    "categorias": [
+      "accion",
+      "comedia",
+      "drama"
+    ],
+    "tipo": "repetida",
+    "duracion": 164,
+    "satisfaccion": "alto",
+    "resena": "Es la mejor pelicula echa de todos los tiempos!!!",
+    "imagen": "/imagenes/1764158986223-frjge4efi-OIP (2).webp",
+    "fecha": "2025-11-26T12:09:46.228Z"
+  },
+  {
+    "id": 1764158928607,
+    "nombre": "Norbit",
+    "categorias": [
+      "comedia",
+      "otros"
+    ],
+    "tipo": "repetida",
+    "duracion": 165,
+    "satisfaccion": "medio",
+    "resena": "Es muy graciosa la pelicula!!!",
+    "imagen": "/imagenes/1764158928600-aefvi4m9h-OIP (1).webp",
+    "fecha": "2025-11-26T12:08:48.607Z"
+  },
+  {
+    "id": 1764158873971,
+    "nombre": "Madagascar 2",
+    "categorias": [
+      "comedia",
+      "otros"
+    ],
+    "tipo": "repetida",
+    "duracion": 160,
+    "satisfaccion": "alto",
+    "resena": "Es una muy buena pelicula para verla en familia",
+    "imagen": "/imagenes/1764158873943-8b58ld6iv-R (2).jpeg",
+    "fecha": "2025-11-26T12:07:53.971Z"
+  },
+  {
+    "id": 1764125014526,
+    "nombre": "Arcane",
+    "categorias": [
+      "accion",
+      "drama",
+      "otros"
+    ],
+    "tipo": "nueva",
+    "duracion": 200,
+    "satisfaccion": "alto",
+    "resena": "Muy buena la serie",
+    "imagen": "/imagenes/1764125014524-jat2tgkpw-8c2d8dc9-03ce-4e3c-a309-dfd0f8fca719_1920x1200.jpg",
+    "fecha": "2025-11-26T02:43:34.526Z"
+  },
+  {
+    "id": 1764124958607,
+    "nombre": "House Of Dragon",
+    "categorias": [
+      "accion",
+      "drama",
+      "otros"
+    ],
+    "tipo": "nueva",
+    "duracion": 300,
+    "satisfaccion": "alto",
+    "resena": "Muy buena serie",
+    "imagen": "/imagenes/1764124958605-9r842u55s-450_1000.jpeg",
+    "fecha": "2025-11-26T02:42:38.607Z"
+  },
+  {
+    "id": 1764123081846,
+    "nombre": "El conjuro",
+    "categorias": [
+      "terror",
+      "thriller"
+    ],
+    "tipo": "repetida",
+    "duracion": 160,
+    "satisfaccion": "alto",
+    "resena": "Da mucho miedo !!!!",
+    "imagen": "/imagenes/1764123081844-jbilydhy6-unnamed.jpg",
+    "fecha": "2025-11-26T02:11:21.846Z"
+  }
+]
